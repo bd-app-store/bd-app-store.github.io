@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "bd.apps.store",
+        "package_name": "io.github.bd_app_store.twa",
         "sha256_cert_fingerprints": ["33:F3:03:EE:9A:6C:13:89:3E:2F:03:6B:6C:EF:70:6E:3C:26:4D:B2:92:F5:0D:6A:F5:D5:C1:95:BB:0C:EB:76"]
       }
     }]
